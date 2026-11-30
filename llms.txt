@@ -1,22 +1,16 @@
 # Bellaire Mobile Car Detailing Co
 
-> Appointment-based mobile car detailing in Bellaire, Texas.
+> Mobile car detailing in Bellaire, Texas: interior detailing, exterior hand wash, mobile car wash and headlight polishing. Call or book online.
 
-## Primary pages
-- [Homepage](https://bellairecardetailingco.us/): Business, service, pricing, process, and contact information.
-- [Services](https://bellairecardetailingco.us/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://bellairecardetailingco.us/#local-detailing): How mobile detailing works in Bellaire.
-
-## Verified business facts
-- Business name: Bellaire Mobile Car Detailing Co
-- Primary service area: Bellaire, Texas
-- Telephone: +1 346-776-8197
-- Service: Appointment-based mobile car detailing
+## Business facts
+- Name: Bellaire Mobile Car Detailing Co
+- Address: 5200 Bellaire Blvd, Bellaire, TX 77401
+- Phone: +1 346-776-8197
 - Booking: https://bellairecardetailingco.us/scheduling
-- Google review profile: https://g.page/r/CWWl6rSbCFHXEBM/review
+- Pricing: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
+## Pages
+- [Home](https://bellairecardetailingco.us/)
 - [Services](https://bellairecardetailingco.us/services/)
 - [Interior Car Detailing](https://bellairecardetailingco.us/services/interior-car-detailing/)
 - [Exterior Car Detailing](https://bellairecardetailingco.us/services/exterior-car-detailing/)
@@ -24,4 +18,3 @@
 - [Headlight Restoration & Polishing](https://bellairecardetailingco.us/services/headlight-restoration/)
 - [About](https://bellairecardetailingco.us/about/)
 - [Contact](https://bellairecardetailingco.us/contact/)
-<!-- SEO-NEXT:END -->

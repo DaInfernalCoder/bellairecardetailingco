@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
-  <title id="title">Bellaire Mobile Car Detailing Co logo</title>
-  <desc id="desc">A rising spire inside two inspection rings</desc>
-  <rect width="120" height="120" rx="28" fill="#25223A"/>
-  <circle cx="60" cy="62" r="38" fill="none" stroke="#E6E4EE" stroke-width="7"/>
-  <circle cx="60" cy="62" r="25" fill="none" stroke="#6F7DDF" stroke-width="4" stroke-dasharray="10 7"/>
-  <path d="M39 85 60 25l21 60-21-13z" fill="#E0A43A" stroke="#FBFAFD" stroke-width="5" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 64 64" role="img" aria-label="Bellaire Mobile Car Detailing Co logo"><title>Bellaire Mobile Car Detailing Co</title><circle cx="32" cy="32" r="32" fill="#6B1E2A"/><circle cx="32" cy="32" r="25" fill="none" stroke="#C9A46A" stroke-width="1.6"/><path d="M32 15c6 8.5 10 14.2 10 18.7a10 10 0 0 1-20 0c0-4.5 4-10.2 10-18.7z" fill="#FBF8F3"/><path d="M27 36a5 5 0 0 0 5 5" fill="none" stroke="#6B1E2A" stroke-width="2.2" stroke-linecap="round"/></svg>
