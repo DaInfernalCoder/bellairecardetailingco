@@ -1,4 +1,1 @@
-(()=>{const t=document.querySelector('.nav-toggle'),n=document.getElementById('site-nav');
-if(t&&n){t.addEventListener('click',()=>{const o=n.classList.toggle('open');t.setAttribute('aria-expanded',o)});
-n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');t.setAttribute('aria-expanded','false')}))}
-document.querySelectorAll('[data-year]').forEach(e=>e.textContent=new Date().getFullYear());})();
+document.querySelectorAll('.nav-toggle').forEach(function(b){b.addEventListener('click',function(){var m=document.getElementById('site-menu');var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});});document.querySelectorAll('[data-year]').forEach(function(e){e.textContent=new Date().getFullYear();});

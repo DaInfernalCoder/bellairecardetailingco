@@ -1,6 +1,6 @@
 # Bellaire Mobile Car Detailing Co
 
-> Mobile car detailing in Bellaire, Texas: interior detailing, exterior hand wash, mobile car wash and headlight polishing. Call or book online.
+> Mobile car detailing in Bellaire, Texas: interior detailing, exterior hand wash, mobile car wash and headlight restoration for Bellaire, West University Place, Meyerland and Braeswood Place.
 
 ## Business facts
 - Name: Bellaire Mobile Car Detailing Co
@@ -8,13 +8,30 @@
 - Phone: +1 346-776-8197
 - Booking: https://bellairecardetailingco.us/scheduling
 - Pricing: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
+- Service areas: Bellaire, West University Place, Meyerland, Braeswood Place
+
+## Services
+- [Interior Car Detailing](https://bellairecardetailingco.us/services/interior-car-detailing/): Vacuuming, steam, shampoo and leather care for the cabin.
+- [Exterior Car Detailing](https://bellairecardetailingco.us/services/exterior-car-detailing/): Hand wash, rims, tires and door jambs for a clean, even finish.
+- [Mobile Car Wash](https://bellairecardetailingco.us/services/mobile-car-wash/): A hand wash at your driveway, scheduled around your week.
+- [Headlight Restoration & Polishing](https://bellairecardetailingco.us/services/headlight-restoration/): Polishing that clears yellow, cloudy lenses.
+
+## Locations
+- [Bellaire](https://bellairecardetailingco.us/locations/bellaire-tx/): The City of Bellaire: Bellaire Boulevard, Rice Village's neighbor and shaded residential streets.
+- [West University Place](https://bellairecardetailingco.us/locations/west-university-place-tx/): Tree-lined streets, Rice Village and a compact, walkable grid.
+- [Meyerland](https://bellairecardetailingco.us/locations/meyerland-tx/): Mid-century ranch homes, wide lots and tall pines along Beechnut and Braes Bayou.
+- [Braeswood Place](https://bellairecardetailingco.us/locations/braeswood-place-tx/): Quiet streets and larger homes near Brays Bayou and the Medical Center.
 
 ## Pages
 - [Home](https://bellairecardetailingco.us/)
 - [Services](https://bellairecardetailingco.us/services/)
-- [Interior Car Detailing](https://bellairecardetailingco.us/services/interior-car-detailing/)
-- [Exterior Car Detailing](https://bellairecardetailingco.us/services/exterior-car-detailing/)
-- [Mobile Car Wash](https://bellairecardetailingco.us/services/mobile-car-wash/)
-- [Headlight Restoration & Polishing](https://bellairecardetailingco.us/services/headlight-restoration/)
+- [Locations](https://bellairecardetailingco.us/locations/)
 - [About](https://bellairecardetailingco.us/about/)
+- [Reviews](https://bellairecardetailingco.us/reviews/)
+- [Gallery](https://bellairecardetailingco.us/gallery/)
+- [FAQ](https://bellairecardetailingco.us/faq/)
 - [Contact](https://bellairecardetailingco.us/contact/)
+- [Blog](https://bellairecardetailingco.us/blog/)
+- [Short Trips and Car Interiors](https://bellairecardetailingco.us/blog/short-trips-hard-on-car-interiors/)
+- [Protecting Paint Under Mature Trees](https://bellairecardetailingco.us/blog/sap-pollen-paint-under-mature-trees/)
+- [What to Expect From Your First Mobile Detail](https://bellairecardetailingco.us/blog/first-mobile-detail-bellaire/)

@@ -5,8 +5,16 @@
         "source": "/(.*)",
         "headers": [
           {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
             "key": "X-Content-Type-Options",
             "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
           },
           {
             "key": "Referrer-Policy",
@@ -15,6 +23,10 @@
           {
             "key": "Permissions-Policy",
             "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
           }
         ]
       },
@@ -47,20 +59,57 @@
   ],
   "files": [
     "/404.html",
+    "/5e2b8c7d41f09a36c8d27b5e90a1f4c3.txt",
     "/about/index.html",
-    "/assets/bellaire-foam-spray.jpg",
-    "/assets/bellaire-garage-rinse.jpg",
-    "/assets/bellaire-grille-wash.jpg",
-    "/assets/bellaire-hand-wash.jpg",
-    "/assets/bellaire-paint-wipe.jpg",
-    "/assets/bellaire-pressure-rinse.jpg",
-    "/assets/bellaire-sponge-suds.jpg",
-    "/assets/bellaire-window-wash.jpg",
+    "/assets/detailer-wiping-silver-porsche-door-sm.webp",
+    "/assets/detailer-wiping-silver-porsche-door.webp",
     "/assets/favicon.svg",
+    "/assets/foam-spray-black-coupe-garage-wash-sm.webp",
+    "/assets/foam-spray-black-coupe-garage-wash.webp",
+    "/assets/hand-washing-grille-with-sponge-sm.webp",
+    "/assets/hand-washing-grille-with-sponge.webp",
     "/assets/logo.svg",
+    "/assets/pressure-rinse-dark-car-hood-garage-sm.webp",
+    "/assets/pressure-rinse-dark-car-hood-garage.webp",
+    "/assets/rinsing-white-sports-car-garage-bay-sm.webp",
+    "/assets/rinsing-white-sports-car-garage-bay.webp",
+    "/assets/soapy-sponge-held-over-black-door-sm.webp",
+    "/assets/soapy-sponge-held-over-black-door.webp",
+    "/assets/soapy-window-seen-from-inside-car-sm.webp",
+    "/assets/soapy-window-seen-from-inside-car.webp",
+    "/assets/water-spray-rainbow-dark-door-sm.webp",
+    "/assets/water-spray-rainbow-dark-door.webp",
+    "/blog/first-mobile-detail-bellaire/index.html",
+    "/blog/index.html",
+    "/blog/sap-pollen-paint-under-mature-trees/index.html",
+    "/blog/short-trips-hard-on-car-interiors/index.html",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
+    "/locations/bellaire-tx/exterior-car-detailing-bellaire/index.html",
+    "/locations/bellaire-tx/headlight-restoration-bellaire/index.html",
+    "/locations/bellaire-tx/index.html",
+    "/locations/bellaire-tx/interior-car-detailing-bellaire/index.html",
+    "/locations/bellaire-tx/mobile-car-wash-bellaire/index.html",
+    "/locations/braeswood-place-tx/exterior-car-detailing-braeswood/index.html",
+    "/locations/braeswood-place-tx/headlight-restoration-braeswood/index.html",
+    "/locations/braeswood-place-tx/index.html",
+    "/locations/braeswood-place-tx/interior-car-detailing-braeswood/index.html",
+    "/locations/braeswood-place-tx/mobile-car-wash-braeswood/index.html",
+    "/locations/index.html",
+    "/locations/meyerland-tx/exterior-car-detailing-meyerland/index.html",
+    "/locations/meyerland-tx/headlight-restoration-meyerland/index.html",
+    "/locations/meyerland-tx/index.html",
+    "/locations/meyerland-tx/interior-car-detailing-meyerland/index.html",
+    "/locations/meyerland-tx/mobile-car-wash-meyerland/index.html",
+    "/locations/west-university-place-tx/exterior-car-detailing-west-u/index.html",
+    "/locations/west-university-place-tx/headlight-restoration-west-u/index.html",
+    "/locations/west-university-place-tx/index.html",
+    "/locations/west-university-place-tx/interior-car-detailing-west-u/index.html",
+    "/locations/west-university-place-tx/mobile-car-wash-west-u/index.html",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
     "/services/exterior-car-detailing/index.html",
@@ -68,7 +117,6 @@
     "/services/index.html",
     "/services/interior-car-detailing/index.html",
     "/services/mobile-car-wash/index.html",
-    "/site.webmanifest",
     "/sitemap.xml",
     "/styles.css"
   ]
