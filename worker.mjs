@@ -12,6 +12,7 @@ export default {
  async fetch(request,env) {
   const url=new URL(request.url), p=url.pathname;
   const host=policy.domains.find(d=>d.name===url.hostname);
+  if(url.protocol==='http:'&&host&&!host.redirect) return redirect(url,'https://'+url.hostname+p,301);
   if(host?.redirect) return redirect(url,'https://'+host.redirect+p,host.redirectStatusCode||308);
   for(const rule of policy.config.redirects||[]) {
    if((rule.has||[]).some(h=>h.type!=='host'||h.value!==url.hostname)) continue;
