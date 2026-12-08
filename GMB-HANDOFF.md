@@ -6,7 +6,7 @@ Launch Bellaire Mobile Car Detailing Co (planned on gmbreview.shop/map) with its
 ## Confirmed
 - Service: Mobile Car Detailing, Bellaire, Texas
 - Domain: `bellairecardetailingco.us` (Spaceship, 1 year, auto-renew off, registered 2026-11-29, `.us` WHOIS public)
-- Phone: `+1 346-776-8197` (GHL, routed to IVR `sumit- mobile car detailing`)
+- Phone: `+1 346-646-3787` (GHL, routed to IVR `sumit- mobile car detailing`)
 - Address: `5200 Bellaire Blvd, Bellaire, TX 77401`
 - Booking: https://bellairecardetailingco.us/scheduling (Worker `gmb-scheduler`)
 - Cloudflare zone: nameservers hasslo/vivienne.ns.cloudflare.com saved at Spaceship
