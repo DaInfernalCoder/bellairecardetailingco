@@ -6,7 +6,7 @@
 - Name: Bellaire Mobile Car Detailing Co
 - Address: 5200 Bellaire Blvd, Bellaire, TX 77401
 - Booking: https://bellairecardetailingco.us/scheduling
-- Pricing: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
+- Pricing: Interior Detail $200, Interior Detail with shampoo $250, Exterior Wash add-on $50 ($150 on its own)
 - Service areas: Bellaire, West University Place, Meyerland, Braeswood Place
 
 ## Services
